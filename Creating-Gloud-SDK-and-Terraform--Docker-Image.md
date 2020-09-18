@@ -1,5 +1,3 @@
-# Creating Gloud SDK and Terraform Docker Image
-
 This repo triggered automatically every commit.
 
 It has only two files; `Dockerfile` and `.gitlab-ci.yml`.
