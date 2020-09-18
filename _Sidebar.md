@@ -22,4 +22,6 @@
 
 5. [[Infrastructure as Code with Terraform|iac-terraform]]
 
-5. [[Versions|versions]]
+6. [[Versions|versions]]
+
+7. [[Final|final]]
