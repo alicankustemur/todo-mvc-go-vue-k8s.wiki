@@ -3,6 +3,7 @@
 
 ## Creating Kubernetes Cluster
 1. [[Introduction|introduction]]
+
 2. [[Getting Started|getting-started]]
 
 3. [[Prerequisites|prerequisites]]
@@ -14,8 +15,6 @@
   * [[Cloud Project|cloud-project]]
 
   * [[Service Account|service-account]]
-
-  * [[Service Account Key|service-account-key]]
 
   * [[Install Kubectl|install-kubectl]]
 
