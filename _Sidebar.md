@@ -18,4 +18,4 @@
 
   * [[Install Kubectl|install-kubectl]]
 
-4. [Deployment](#deployment)
+4. [[Deployment|deployment]]
