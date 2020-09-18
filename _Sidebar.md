@@ -28,22 +28,22 @@
 
 ## Go Echo (back-end)
 
-1. [[Introduction|back-end#introduction]]
+1. [[Introduction|back-end-introduction]]
 
-2. [[Getting Started|getting-started]]
+2. [[Getting Started|back-end-getting-started]]
 
-3. [[Prerequisites|prerequisites]]
+3. [[Prerequisites|back-end-prerequisites]]
 
-  * [[Install Go Tools|install-go-tools]]
+  * [[Install Go Tools|back-end-install-go-tools]]
 
-  * [[GitLab Variables|gitlab-variables]]
+  * [[GitLab Variables|back-end-gitlab-variables]]
 
-  * [[Pipeline|pipeline]]
+  * [[Pipeline|back-end-pipeline]]
 
-4. [[Testing|testing]]
+4. [[Testing|back-end-testing]]
 
-5. [[Deployment|deployment]]
+5. [[Deployment|back-end-deployment]]
 
-6. [[Helm|helm]]
+6. [[Helm|back-end-helm]]
 
-7. [[Final|final]]
+7. [[Final|back-end-final]]
