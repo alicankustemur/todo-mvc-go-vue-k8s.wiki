@@ -19,3 +19,5 @@
   * [[Install Kubectl|install-kubectl]]
 
 4. [[Deployment|deployment]]
+
+5. [[Infrastructure as Code with Terraform|iac-terraform]]
